@@ -292,15 +292,15 @@ If you're building something interesting in these areas, I'd be happy to explore
 
 ### 📈 Contribution Activity Graph
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chetan-maikhuri&theme=github-compact&hide_border=true&area=true)
+![GitHub Contribution Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chetan-maikhuri&theme=github_dark)
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chetan-maikhuri&show_icons=true&theme=ambient_gradient&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chetan-maikhuri&show_icons=true&theme=ambient_gradient&hide_border=true)
 
 ### 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chetan-maikhuri&theme=ambient_gradient&hide_border=true&layout=compact&langs_count=10)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=chetan-maikhuri&theme=ambient_gradient&hide_border=true&layout=compact&langs_count=10)
 
 ---
 
