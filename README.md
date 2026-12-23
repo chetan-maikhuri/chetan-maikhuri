@@ -2,7 +2,7 @@
 
 ### Quality Engineering Leader | Platform Quality Engineering | Automation & Engineering Excellence
 
-**13+ years of experience** building and leading quality engineering practices across SaaS, eCommerce, BFSI, healthcare, financial markets, and large-scale consumer platforms.
+**14+ years of experience** building and leading quality engineering practices across SaaS, eCommerce, BFSI, healthcare, financial markets, and large-scale consumer platforms.
 
 I work at the intersection of **engineering, quality, automation, reliability, and delivery** — building scalable automation platforms, strengthening CI/CD quality gates, improving production readiness, and helping engineering organizations move toward **quality-by-design**.
 
